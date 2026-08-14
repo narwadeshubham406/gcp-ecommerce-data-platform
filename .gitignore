@@ -36,3 +36,6 @@ data/processed/*
 # GCP credentials
 *.json
 !requirements.json
+
+# Test data
+data/test_bad_data/
